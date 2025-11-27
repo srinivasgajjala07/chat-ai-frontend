@@ -23,7 +23,10 @@ export default function App() {
     setLoading(true);
 
     try {
-      const res = await axios.post("https://chat-ai-backend-9m0s.onrender.com/chat/ask", {
+      // 🔥 Use Vercel environment variable
+      const backendUrl = import.meta.env.VITE_BACKEND_URL;
+
+      const res = await axios.post(backendUrl, {
         message: userMsg.text,
       });
 
