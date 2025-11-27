@@ -23,7 +23,7 @@ export default function App() {
     setLoading(true);
 
     try {
-      const res = await axios.post("http://localhost:8085/chat/ask", {
+      const res = await axios.post("https://chat-ai-backend-9m0s.onrender.com/chat/ask", {
         message: userMsg.text,
       });
 
